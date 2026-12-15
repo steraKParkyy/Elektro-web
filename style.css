@@ -59,7 +59,6 @@ img { max-width: 100%; display: block; }
    SECTION BASE
 =========================== */
 .section {
-    min-height: 100vh;
     padding: 6rem 0;
     background-color: #000;
     display: flex;
@@ -174,7 +173,7 @@ img { max-width: 100%; display: block; }
     border-radius: 0;
     font-size: 0.9rem;
     font-weight: 500;
-    color: var(--gray-light);
+    /* color: var(--gray-light); */
     transition: all var(--transition);
     position: relative;
 }
@@ -308,7 +307,7 @@ img { max-width: 100%; display: block; }
     font-size: 0.65rem;
     font-weight: 700;
     letter-spacing: 0.05em;
-    color: var(--gray);
+    /* color: var(--gray); */
     padding: 0.5rem 0;
     transition: all var(--transition);
     position: relative;
@@ -453,10 +452,10 @@ img { max-width: 100%; display: block; }
     background-image:
         linear-gradient(rgba(13,13,13,0.25), rgba(13,13,13,0.25)),
         linear-gradient(90deg, rgba(13,13,13,0.88) 0%, rgba(13,13,13,0.72) 42%, rgba(13,13,13,0.12) 100%),
-        url("images/elektrina.png");
+        url("images/homeimg.jpeg");
     background-position: center, center, center;
     background-repeat: no-repeat;
-    background-size: 100% 100%, 100% 100%, 100% auto;
+    background-size: 100% 100%, 100% 100%, cover;
 }
 
 .hero-grid {
@@ -688,6 +687,9 @@ img { max-width: 100%; display: block; }
 .sluzba-icon {
     font-size: 2rem;
     margin-bottom: 1rem;
+    /* background: #D4A800;
+    width: 48px;
+    height: 48px; */
 }
 
 .sluzba-card h3 {
