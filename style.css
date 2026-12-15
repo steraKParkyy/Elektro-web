@@ -10,7 +10,7 @@
     --yellow: #F5C400;
     --yellow-dark: #D4A800;
     --grid-line: rgba(245,196,0,0.10);
-    --grid-edge-fade: linear-gradient(to bottom, #000 0%, transparent 18%, transparent 90%, #000 100%);
+    --grid-edge-fade: linear-gradient(to bottom, #000 0%, transparent 10%, transparent 96%, #000 100%);
     --dark: #0D0D0D;
     --dark2: #000000;
     --dark3: #1E1E1E;
